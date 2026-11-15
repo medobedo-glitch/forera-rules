@@ -1,0 +1,12 @@
+[
+  {
+    "remarks": "League of Legends",
+    "outboundTag": "proxy",
+    "process": ["League of Legends.exe"]
+  },
+  {
+    "remarks": "Everything else direct",
+    "outboundTag": "direct",
+    "port": "0-65535"
+  }
+]
