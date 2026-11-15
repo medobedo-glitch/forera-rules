@@ -1,5 +1,5 @@
 {
-  "Version": "Forera-4",
+  "Version": "Forera-5",
   "RoutingItems": [
     {
       "Remarks": "Aion2 Steam",
@@ -12,6 +12,10 @@
     {
       "Remarks": "Helldivers2",
       "Url": "https://raw.githubusercontent.com/medobedo-glitch/forera-rules/refs/heads/main/rules/helldivers2-steam.json"
+    },
+    {
+      "Remarks": "League of Legends EU/MENA",
+      "Url": "https://raw.githubusercontent.com/medobedo-glitch/forera-rules/refs/heads/main/rules/lol.json"
     }
   ]
 }
