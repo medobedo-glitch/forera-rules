@@ -1,0 +1,12 @@
+[
+  {
+    "remarks": "Black Desert",
+    "outboundTag": "proxy",
+    "process": ["BlackDesert64.exe"]
+  },
+  {
+    "remarks": "Everything else direct",
+    "outboundTag": "direct",
+    "port": "0-65535"
+  }
+]
