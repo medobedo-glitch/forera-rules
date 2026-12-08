@@ -1,0 +1,12 @@
+[
+  {
+    "remarks": "HogwartsLegacy",
+    "outboundTag": "proxy",
+    "process": ["ArcaneMPLauncher.exe", "HogwartsLegacy.exe"]
+  },
+  {
+    "remarks": "Everything else direct",
+    "outboundTag": "direct",
+    "port": "0-65535"
+  }
+]
