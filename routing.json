@@ -1,5 +1,5 @@
 {
-  "Version": "Forera-6",
+  "Version": "Forera-7",
   "RoutingItems": [
     {
       "Remarks": "Aion2 Steam",
@@ -20,6 +20,10 @@
     {
       "Remarks": "Black Desert",
       "Url": "https://raw.githubusercontent.com/medobedo-glitch/forera-rules/refs/heads/main/rules/black-desert.json"
+    },
+    {
+      "Remarks": "Hogwarts Legacy",
+      "Url": "https://raw.githubusercontent.com/medobedo-glitch/forera-rules/refs/heads/main/rules/hogwarts-legacy.json"
     }
   ]
 }
